@@ -61,7 +61,7 @@ function Hero() {
           </div>
 
           <div className="hero-socials">
-            <a href="https://linkedin.com/in/maanya-kumari" target="_blank" rel="noreferrer">
+            <a href="https://www.linkedin.com/in/maanya-kumari-it?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noreferrer">
               LinkedIn
             </a>
             <a href="https://github.com/maanyakumari-IT" target="_blank" rel="noreferrer">
